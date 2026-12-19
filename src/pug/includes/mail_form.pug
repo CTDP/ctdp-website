@@ -1,11 +1,10 @@
-p 
-  | You can reach us for permission requests and other questions.
-  | For permission requests, please provide references of previous work. 
-  | We do not give permission for commercial projects.
-p
-  i Be aware, CTDP is not active anymore and response times are accordingly low.
 
-form#contactForm(action='https://api.web3forms.com/submit' method='POST')
+p
+  | We won't respond to permission requests anymore, 
+  a(href="https://devblog.ctdp.net/2026/12/mod-conversions-and-permissions/") please read our statement instead.
+
+
+form.mb-3#contactForm(action='https://api.web3forms.com/submit' method='POST')
   // Replace with your Access Key
   input(type='hidden' name='access_key' value='2bf4c41b-a261-4458-9494-53975af5b749')
   input(type="hidden" name="subject" value="New Submission from CTDP.net")
@@ -59,3 +58,6 @@ form#contactForm(action='https://api.web3forms.com/submit' method='POST')
   p#result.text-base.text-center.text-gray-400
 
   button#submitButton.btn.btn-primary.btn-xl(type='submit') Send
+
+p
+  i Be aware, CTDP is not active anymore and response times are accordingly low.
