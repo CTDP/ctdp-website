@@ -28,18 +28,20 @@
               li
                 a.btn.btn-primary.btn-lg(href='https://download.ctdp.net/rf/Bahrain_International_Circuit_by_CTDP_v2.0BETA.zip')
                   i.fa.fa-download.fa-fw
-                  span.network-name Download
+                  span.network-name Download for rFactor
             ul.list-inline.item-details
-              li
-                | Game:
-                strong
+              tr
+                th(scope="row") Game
+                td 
                   a(href='https://www.rfactor.net/') rFactor
-              li
-                | Latest Release:
-                strong 2.0 - May 2009
-              li
-                | Size:
+              tr
+                th(scope="row") Release
+                td 2.0 - May 2009
+              tr
+                th(scope="row") Size
                 strong 41 MB
-            a.btn.btn-dark(href="#portfolio")
+        .row
+          .col
+            a.btn.btn-dark.my-3(href="#portfolio")
               i.fa.fa-times
               |  Close

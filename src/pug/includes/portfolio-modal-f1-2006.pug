@@ -28,22 +28,40 @@
               li
                 a.btn.btn-primary.btn-lg(href='https://download.ctdp.net/rf/Formula_One_2006_by_CTDP_v1.2.1.zip')
                   i.fa.fa-download.fa-fw
-                  span.network-name Download
-            ul.list-inline.item-details
-              li
-                | Game:
-                strong
+                  span.network-name Download for rFactor
+            table.table.item-details
+              tr
+                th(scope="row") Game
+                td 
                   a(href='https://www.rfactor.net/') rFactor
-              li
-                | Latest Release:
-                strong 1.2.1 - June 2010
-              li
-                | More:
-                strong
+              tr
+                th(scope="row") Release
+                td 1.2.1 - June 2010
+              tr
+                th(scope="row") Size
+                td 244 MB
+              tr
+                th(scope="row") More
+                td
                   a(href='https://download.ctdp.net/rf/Formula_One_2006_Dedicated_Server_Edition_by_CTDP_v1.2.1.zip') Dedicated Server
-                |        |
-                strong
+                  |        |
                   a(href='https://download.ctdp.net/tools/CTDP-F1-2006-Templates-V1.0.7z') Templates
-            a.btn.btn-dark(href="#portfolio")
+        .row
+          .col
+            iframe(width="640" height="480" src="https://sketchfab.com/playlists/embed?collection=1c99a6f285314a38827d892ff59035d0&autostart=0"
+              title="F1 2006 by CTDP"
+              frameborder="0"
+              allowfullscreen
+              mozallowfullscreen="true"
+              webkitallowfullscreen="true"
+              allow="autoplay; fullscreen; xr-spatial-tracking"
+              xr-spatial-tracking
+              execution-while-out-of-viewport
+              execution-while-not-rendered
+              web-share)
+              
+        .row
+          .col
+            a.btn.btn-dark.my-3(href="#portfolio")
               i.fa.fa-times
               |  Close
