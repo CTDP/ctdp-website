@@ -18,58 +18,61 @@
         .row.justify-content-center
           .col-md-8
             p
-              | You have waited long time, but CTDP brings you the real F1-experience for rFactor and F1Challenge.
+              | You have waited long time, but CTDP brings you the real F1-experience for rFactor and F1-Challenge.
               | You can get the complete F1 season 2005 a full line of cars: all polished, cleaned and prepared for your race.
               | And that won&apos;t be an easy one, but instead you get physics, which will demand all your cunning to succeed. Who said F1 was easy, has never tried ... the real thing.
             p I wish it was real!
-
-            .row 
-              .col-md
-                ul.list-inline.intro-social-buttons
-                  li
-                    a.btn.btn-primary.btn-lg(href='https://download.ctdp.net/rf/Formula_One_2005_by_CTDP_V1.2.exe')
-                      i.fa.fa-download.fa-fw
-                      span.network-name Download for rFactor
-                ul.list-inline.item-details
-                  li
-                    | Game:
-                    strong
-                      a(href='https://www.rfactor.net/') rFactor
-                  li
-                    | Latest Release:
-                    strong 1.2 - October 2006
-                  li
-                    | Size:
-                    strong
-                      | 213 MB
-                  li
-                    | More:
-                    strong
-                      a(href='https://download.ctdp.net/tools/CTDP-F1-2005-Templates-V1.2.7z') Templates
-                    |                                     |
-                    strong
-                      a(href='https://readme.ctdp.net/f12005rf/f12005rfReadme.htm') Documentation
-              .col-md
-                ul.list-inline.intro-social-buttons
-                  li
-                    a.btn.btn-primary.btn-lg(href='https://www.moddb.com/mods/ctdp-f1-2005/downloads/ctdp-f1-2005')
-                      i.fa.fa-download.fa-fw
-                      span.network-name Download for F1Challenge
-                ul.list-inline.item-details
-                  li
-                    | Game:
-                    strong F1Challenge
-                  li
-                    | Latest Release:
-                    strong 1.1 - November 2005
-                  li
-                    | Size:
-                    strong
-                      | 502 MB
-                  li
-                    | More:
-                    strong
-                      a(href='https://download.ctdp.net/tools/CTDP-F1-2005-Templates-V1.2.7z') Templates
-            a.btn.btn-dark(href="#portfolio")
+        .row
+          .col
+            table.table.item-details
+              tr
+                th(scope="row") 
+                td 
+                  a.btn.btn-primary.btn-lg(href='https://download.ctdp.net/rf/Formula_One_2005_by_CTDP_V1.2.exe')
+                    i.fa.fa-download.fa-fw
+                    span.network-name Download for rFactor
+                td 
+                  a.btn.btn-primary.btn-lg(href='https://www.moddb.com/mods/ctdp-f1-2005/downloads/ctdp-f1-2005')
+                    i.fa.fa-download.fa-fw
+                    span.network-name Download for F1-Challenge
+              tr
+                th(scope="row") Game
+                td 
+                  a(href='https://www.rfactor.net/') rFactor
+                td F1-Challenge
+              tr
+                th(scope="row") Release
+                td 1.2 - October 2006
+                td 1.1 - November 2005
+              tr
+                th(scope="row") Size
+                td 213 MB
+                td 502 MB
+              tr
+                th(scope="row") More
+                td
+                  a(href='https://download.ctdp.net/tools/CTDP-F1-2005-Templates-V1.2.7z') Templates
+                  |                                     |
+                  a(href='https://readme.ctdp.net/f12005rf/f12005rfReadme.htm') Documentation
+                td
+                  a(href='https://download.ctdp.net/tools/CTDP-F1-2005-Templates-V1.2.7z') Templates
+              
+                      
+        .row
+          .col
+            iframe(width="640" height="480" src="https://sketchfab.com/playlists/embed?collection=86955d58d1b34acdb80ebccd06c6afad&autostart=0"
+                title="F1 2005 by CTDP"
+                frameborder="0"
+                allowfullscreen
+                mozallowfullscreen="true"
+                webkitallowfullscreen="true"
+                allow="autoplay; fullscreen; xr-spatial-tracking"
+                xr-spatial-tracking
+                execution-while-out-of-viewport
+                execution-while-not-rendered
+                web-share)
+        .row
+          .col
+            a.btn.btn-dark.my-3(href="#portfolio")
               i.fa.fa-times
               |  Close
